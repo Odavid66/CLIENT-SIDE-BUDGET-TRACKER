@@ -1,0 +1,44 @@
+*
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root
+{
+    --color-1: #087E8B;
+    --color-2: #FFBF46;
+    --color-3: #ADF5FF;
+    --color-4: #6E2594;
+    --color-5: #A1EF8B;
+}
+body {
+  font-family: sans-serif;
+  background: var(--color-4);
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+main {
+  background: var(--color-3 );
+  padding: 20px;
+  border-radius: 12px;
+  min-width: 400px;
+  max-width: 80%;
+}
+
+#transaction-list li {
+  list-style: none;
+  padding: 8px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+}
+
+.income {
+  background-color: #c8f7c5;
+}
+
+.expense {
+  background-color: #f7c5c5;
+}
